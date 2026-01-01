@@ -1,0 +1,53 @@
+<div class="container">
+    <div class="row">
+        <div class="col">
+            <h1>Online Contact Application
+                <a routerLink="add-contact" class="btn btn-success ms-3"><i class="fa-solid fa-user-plus me-2"></i>Add New</a>
+            </h1>
+            <p>{{loginDetails | date:"short"}}</p>
+            <p style="text-align: justify;">
+                Thi is Dummy data Lorem, ipsum dolor sit amet consectetur adipisicing elit. Aut recusandae voluptatibus incidunt in enim? Officiis hic distinctio excepturi, nam sapiente facere exercitationem suscipit nemo fuga, enim magni, obcaecati adipisci corrupti Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, quidem? Quod sint aliquam blanditiis tempora necessitatibus perspiciatis nobis a, sapiente obcaecati saepe ut iste qui error consequatur ipsa dolor expedita. Lorem ipsum dolor sit, amet consectetur adipisicing elit. Molestiae asperiores rerum recusandae nam. Ipsa modi deserunt dolor dignissimos soluta hic, maiores, sint atque quod consequuntur illum non autem, nobis excepturi!
+            </p>
+            <div class="row">
+                <div class="col-lg-6">
+                    <input type="text" [(ngModel)]="searchKey" placeholder="Search Contact Here" class="form-control">
+                </div>
+                <div class="col-md-6"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6 mb-3" *ngFor="let contact of allContacts | filter :searchKey:'name' ">
+            <div class="card" >
+                <div class="row">
+                    <div class="col-md-3">
+                        <img class="contact_img" [src]="contact.photo" alt="contact image">
+                    </div>
+                    <div class="col-md-7">
+                        <ul class="list-group">
+                            <li class="list-group-item">Name:<span class="fw-bolder">{{contact.name}}</span></li>
+                            <li class="list-group-item">Mobile:<span class="fw-bolder">{{contact.mobile}}</span></li>
+                            <li class="list-group-item">Email:<span class="fw-bolder">{{contact.email}}</span></li>
+                        </ul>
+                    </div>
+                    <div class="col-md-1 d-flex-column justify-content-center align-items-center">
+                        <a routerLink="view-contact/{{contact.id}}" class="btn btn-success mb-1 ">
+                            <i class="fa-solid fa-eye"></i>
+                        </a>
+                        <a routerLink="edit-contact/{{contact.id}}" class="btn btn-warning mb-1 ">
+                            <i class="fa-solid fa-pen"></i>
+                        </a>
+                        <button (click)="deleteContact(contact.id)" class="btn btn-danger">
+                            <i class="fa-solid fa-trash"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div> 
+    <div class="col-md-6"></div>   
+</div>    

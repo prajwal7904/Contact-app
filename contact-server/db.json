@@ -1,0 +1,98 @@
+{
+  "contacts": [
+    {
+      "id": "ca1",
+      "name": "Sachin",
+      "email": "sachin@gmail.com",
+      "photo": "https://randomuser.me/api/portraits/men/11.jpg",
+      "mobile": "8075823821",
+      "company": "Sachin Company",
+      "title": "Sachin The Common Man",
+      "group": "1"
+    },
+    {
+      "id": "ca2",
+      "name": "Aanya Kapoor",
+      "email": "aanya.kapoor@example.com",
+      "photo": "https://randomuser.me/api/portraits/women/21.jpg",
+      "mobile": "9123456789",
+      "company": "Kapoor Designs",
+      "title": "Creative Director",
+      "group": "2"
+    },
+    {
+      "id": "ca3",
+      "name": "Rahul Mehta",
+      "email": "rahul.mehta@example.com",
+      "photo": "https://randomuser.me/api/portraits/men/31.jpg",
+      "mobile": "9812345678",
+      "company": "Mehta Technologies",
+      "title": "Software Engineer",
+      "group": "3"
+    },
+    {
+      "id": "ca4",
+      "name": "Sana Sheikh",
+      "email": "sana.sheikh@example.com",
+      "photo": "https://randomuser.me/api/portraits/women/41.jpg",
+      "mobile": "9012345678",
+      "company": "Sheikh Solutions",
+      "title": "Marketing Manager",
+      "group": "2"
+    },
+    {
+      "id": "ca5",
+      "name": "Arjun Rao",
+      "email": "arjun.rao@example.com",
+      "photo": "https://randomuser.me/api/portraits/men/51.jpg",
+      "mobile": "9912345678",
+      "company": "Rao Enterprises",
+      "title": "Business Analyst",
+      "group": "1"
+    },
+    {
+      "id": "ca7",
+      "name": "Karan Malhotra",
+      "email": "karan.malhotra@example.com",
+      "photo": "https://randomuser.me/api/portraits/men/71.jpg",
+      "mobile": "9001122334",
+      "company": "Malhotra Logistics",
+      "title": "Operations Lead",
+      "group": "2"
+    },
+    {
+      "id": "ca8",
+      "name": "Divya Nair",
+      "email": "divya.nair@example.com",
+      "photo": "https://randomuser.me/api/portraits/women/81.jpg",
+      "mobile": "8899776655",
+      "company": "Nair Innovations",
+      "title": "Project Manager",
+      "group": "1"
+    },
+    {
+      "id": "ca9",
+      "groupId": "2",
+      "title": "Pranav ",
+      "company": "Pranav Company",
+      "email": "vhbn@gmail.com",
+      "mobile": "1234567890",
+      "name": "pranav",
+      "photo": "https://randomuser.me/api/portraits/men/12.jpg"
+    }
+  ],
+  "groups": [
+    {
+      "id": "1",
+      "name": "friends"
+    },
+    {
+      "id": "2",
+      "name": "family"
+    },
+    {
+      "id": "3",
+      "name": "work"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+<div class="container">
+    <div class="row">
+        <div class="col mt-3">
+            <h1><i class="fa-solid fa-pen me-3"></i>Update contact
+            </h1>
+            <p class="text-align:justify;"> 
+                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia culpa nam vero suscipit, adipisci excepturi reprehenderit praesentium, sint obcaecati esse explicabo nesciunt dolorum distinctio molestias. Quaerat sit cupiditate tempore ex. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, libero quaerat doloribus reprehenderit perferendis reiciendis? Obcaecati distinctio quia voluptatem quam consequuntur fugit voluptates nostrum doloremque! Earum nam alias dolorum ullam. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad enim provident explicabo labore voluptatibus inventore ex a exercitationem ipsa? Expedita earum optio incidunt maiores error officia quo totam, eligendi delectus.
+            </p>
+            
+        </div>
+    </div>
+</div>
+
+
+
+<div class="container mt-2 mb-5  ">
+    <div class="row">
+        <div class="col-md-6">
+            <form #editContactForm="ngForm" class="border p-3">
+              <div class="mb-2">
+                <input name="id" #id="ngModel" [(ngModel)]="contact.id" [value]="contact.id" type="text" placeholder="contact id"  class="form-control">
+              </div>
+              <div *ngIf="id.invalid && id.touched" class="text-danger mb-2">invalid id</div>
+              <div class="mb-2">
+                <input name="name" #name="ngModel" [(ngModel)]="contact.name" [value]="contact.name" type="text" placeholder="name" class="form-control">
+              </div>
+              <div *ngIf="name.invalid && name.touched" class="text-danger mb-2">Please enter valid name</div>
+              <div class="mb-2">
+                <input name="photo" #photo="ngModel" [(ngModel)]="contact.photo" [value]="contact.photo" type="text" placeholder="photo " class="form-control">
+              </div>
+              <div *ngIf="photo.invalid && photo.touched" class="text-danger mb-2">Please enter valid name</div>
+              <div class="mb-2">
+                <input name="mobile" #mobile="ngModel"  pattern="[0-9]" [(ngModel)]="contact.mobile" [value]="contact.mobile" type="text" placeholder="contact Mobile" class="form-control">
+              </div>
+              <div *ngIf="mobile.invalid && mobile.touched" class="text-danger mb-2">Please enter valid name</div>
+              <div class="mb-2">
+                <input name="email" #email="ngModel" [(ngModel)]="contact.email" [value]="contact.email" type="text" placeholder="contact email" class="form-control">
+              </div>
+              <div *ngIf="email.invalid && email.touched" class="text-danger mb-2">Please enter valid name</div>
+              <div class="mb-2">
+                <input name="company" #company="ngModel" [(ngModel)]="contact.company" [value]="contact.company" type="text" placeholder="contact company" class="form-control">
+              </div>
+              <div *ngIf="company.invalid && company.touched" class="text-danger mb-2">Please enter valid name</div>
+              <div class="mb-2"> 
+                <input name="title" #title="ngModel" [(ngModel)]="contact.title" [value]="contact.title" type="text" placeholder="contact title" class="form-control">
+              </div>
+              <div *ngIf="title.invalid && title.touched" class="text-danger mb-2">Please enter valid name</div>
+              <div class="mb-2">
+                <select  name="groupId" class="form-control">
+                    <option selected hidden disabled>choose a group</option>
+                    <option value="group.id" *ngFor="let groups of allGroups">{{groups.name}}</option>
+                    
+                </select>
+              </div>
+              <div class="mb-2 ms-2">
+                <input (click)="editContact(contact)" type="button" value="Update" class="btn btn-success">
+                <a class="btn btn-warning ms-5" routerLink="">Close</a>
+              </div>
+              
+            </form>
+
+        </div>
+        <div class="col-md-6">
+            <img class="contact_img mt-5" [src]="contact.photo" alt="contact image">
+        </div>
+    </div>
+</div>
+
+
+
