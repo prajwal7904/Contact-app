@@ -8,7 +8,8 @@
       "mobile": "8075823821",
       "company": "Sachin Company",
       "title": "Sachin The Common Man",
-      "group": "1"
+      "group": "1",
+      "groupId": "2"
     },
     {
       "id": "ca2",
@@ -18,7 +19,8 @@
       "mobile": "9123456789",
       "company": "Kapoor Designs",
       "title": "Creative Director",
-      "group": "2"
+      "group": "2",
+      "groupId": "3"
     },
     {
       "id": "ca3",
@@ -28,7 +30,8 @@
       "mobile": "9812345678",
       "company": "Mehta Technologies",
       "title": "Software Engineer",
-      "group": "3"
+      "group": "3",
+      "groupId": "1"
     },
     {
       "id": "ca4",
@@ -38,7 +41,8 @@
       "mobile": "9012345678",
       "company": "Sheikh Solutions",
       "title": "Marketing Manager",
-      "group": "2"
+      "group": "2",
+      "groupId": "2"
     },
     {
       "id": "ca5",
@@ -48,7 +52,8 @@
       "mobile": "9912345678",
       "company": "Rao Enterprises",
       "title": "Business Analyst",
-      "group": "1"
+      "group": "1",
+      "groupId": "3"
     },
     {
       "id": "ca7",
@@ -58,7 +63,8 @@
       "mobile": "9001122334",
       "company": "Malhotra Logistics",
       "title": "Operations Lead",
-      "group": "2"
+      "group": "2",
+      "groupId": "1"
     },
     {
       "id": "ca8",
@@ -68,7 +74,8 @@
       "mobile": "8899776655",
       "company": "Nair Innovations",
       "title": "Project Manager",
-      "group": "1"
+      "group": "1",
+      "groupId": "1"
     },
     {
       "id": "ca9",
@@ -79,6 +86,26 @@
       "mobile": "1234567890",
       "name": "pranav",
       "photo": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    {
+      "id": "ca10",
+      "groupId": "3",
+      "name": "Prajwal",
+      "email": "prajwalvechoor123@gmail.com",
+      "photo": "https://img.magnific.com/premium-vector/man-empty-avatar-casual-business-style-vector-photo-placeholder-social-networks-resumes_885953-434.jpg?w=360",
+      "mobile": "9876543210",
+      "company": "Infosys",
+      "title": "Mern "
+    },
+    {
+      "id": "101",
+      "groupId": "2",
+      "name": "Preethu",
+      "photo": "https://img.magnific.com/premium-vector/man-empty-avatar-casual-business-style-vector-photo-placeholder-social-networks-resumes_885953-434.jpg?w=360",
+      "mobile": "9876535461",
+      "email": "preethu@gmail.com",
+      "company": "Niveus",
+      "title": "Cloud Engineering"
     }
   ],
   "groups": [

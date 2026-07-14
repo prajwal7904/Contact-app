@@ -27,6 +27,9 @@ ngOnInit(): void {
     this.api.viewContact(this.contactId)
     .subscribe((result: any) => {
       this.contact = result
+      if (!this.contact.groupId) {
+        this.contact.groupId = '';
+      }
       console.log("Fetched Contact:", this.contact);
     });
   })
@@ -38,6 +41,9 @@ ngOnInit(): void {
   })
 }
   editContact(contact:MyContact){
+    if (!contact.groupId) {
+      contact.groupId = '';
+    }
     this.api.updateContact(this.contactId,contact)
     .subscribe((result:any)=>{
     alert('contact successfull updated')

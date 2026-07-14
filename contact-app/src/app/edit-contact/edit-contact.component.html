@@ -4,7 +4,7 @@
             <h1><i class="fa-solid fa-pen me-3"></i>Update contact
             </h1>
             <p class="text-align:justify;"> 
-                Lorem ipsum, dolor sit amet consectetur adipisicing elit. Mollitia culpa nam vero suscipit, adipisci excepturi reprehenderit praesentium, sint obcaecati esse explicabo nesciunt dolorum distinctio molestias. Quaerat sit cupiditate tempore ex. Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi, libero quaerat doloribus reprehenderit perferendis reiciendis? Obcaecati distinctio quia voluptatem quam consequuntur fugit voluptates nostrum doloremque! Earum nam alias dolorum ullam. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad enim provident explicabo labore voluptatibus inventore ex a exercitationem ipsa? Expedita earum optio incidunt maiores error officia quo totam, eligendi delectus.
+               The Update Contact page enables users to edit and update the details of an existing contact through a pre-filled form. Users can modify information such as name, mobile number, email address, company, designation, profile image, and contact group. After validation, the updated data is sent to the backend using REST APIs and securely stored in MongoDB, ensuring that contact records remain accurate and up to date.
             </p>
             
         </div>
@@ -46,10 +46,9 @@
               </div>
               <div *ngIf="title.invalid && title.touched" class="text-danger mb-2">Please enter valid name</div>
               <div class="mb-2">
-                <select  name="groupId" class="form-control">
-                    <option selected hidden disabled>choose a group</option>
-                    <option value="group.id" *ngFor="let groups of allGroups">{{groups.name}}</option>
-                    
+                <select name="groupId" class="form-control" [(ngModel)]="contact.groupId">
+                    <option value="" selected hidden disabled>choose a group</option>
+                    <option [value]="group.id" *ngFor="let group of allGroups">{{group.name}}</option>
                 </select>
               </div>
               <div class="mb-2 ms-2">
